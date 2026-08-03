@@ -1,0 +1,79 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#fde2f3,#f3e8ff,#e0f2fe);
+}
+
+.container{
+    width:90%;
+    margin:auto;
+    text-align:center;
+    padding:40px 0;
+}
+
+h1{
+    color:#374151;
+    margin-bottom:10px;
+    font-size:40px;
+}
+
+.cards{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:30px;
+    margin-top:40px;
+}
+
+.card{
+    width:320px;
+    background:white;
+    border-radius:25px;
+    padding:30px;
+    text-align:center;
+    box-shadow:0 15px 35px rgba(0,0,0,0.15);
+    transition:0.3s;
+}
+.avatar{
+    width:90px;
+    height:90px;
+    margin:auto;
+    border-radius:50%;
+    background:linear-gradient(135deg,#ec4899,#8b5cf6);
+    color:white;
+    font-size:40px;
+    font-weight:bold;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+h2{
+    margin-top:20px;
+    color:#374151;
+}
+
+.course{
+    margin-top:10px;
+    color:#8b5cf6;
+    letter-spacing:1px;
+    font-weight:bold;
+}
+
+.details{
+    margin-top:25px;
+}
+
+.box{
+    background:#fdf2f8;
+    padding:12px;
+    border-radius:15px;
+    margin-bottom:15px;
+    font-size:18px;
+    color:#444;
+}
